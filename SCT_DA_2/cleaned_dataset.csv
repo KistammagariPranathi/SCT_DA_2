@@ -1,0 +1,6 @@
+CustomerID,Name,Age,City,JoinDate
+101.0,Alice,25.0,Hyderabad,2024-01-10
+102.0,Bob,30.0,Chennai,2024-02-15
+103.0,Charlie,28.0,Delhi,2024-03-01
+104.0,David,28.0,Unknown,2024-04-12
+105.0,Unknown,35.0,Mumbai,2024-05-20
